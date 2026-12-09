@@ -9,5 +9,6 @@ Kviria gives AI agents structured street-level geographic facts through three re
 - [docs.kviria.com](https://docs.kviria.com): quickstart, MCP setup, API reference, and limits
 - [api.kviria.com/mcp/server-card](https://api.kviria.com/mcp/server-card): machine-readable MCP server card
 - [Docs repository](https://github.com/Kviria/docs): documentation source
+- [@kviria/isovist](https://github.com/Kviria/isovist): zero-dependency 2D dual-range isovist and 2.5D skyline visibility engine in TypeScript
 
 Questions or security reports: hello@kviria.com
